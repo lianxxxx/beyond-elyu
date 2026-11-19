@@ -1,3 +1,4 @@
+import { getGuide } from "./guides";
 import { SITE } from "./site";
 
 // JSON-LD graph for the home page. Every claim here is lifted from the site's
@@ -72,6 +73,7 @@ export function guideJsonLd({
   faq: readonly { q: string; a: string }[];
 }) {
   const url = `${SITE.url}${path}`;
+  const guide = getGuide(path);
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -82,8 +84,27 @@ export function guideJsonLd({
         description,
         url,
         inLanguage: "en",
+        image: `${SITE.url}/opengraph-image`,
+        datePublished: guide.published,
+        dateModified: guide.updated,
+        author: { "@type": "Organization", name: SITE.name, url: SITE.url },
+        publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
         about: { "@id": `${SITE.url}/#destination` },
         isPartOf: { "@id": `${SITE.url}/#website` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumbs`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Guides",
+            item: `${SITE.url}/guides`,
+          },
+          { "@type": "ListItem", position: 3, name: guide.label, item: url },
+        ],
       },
       {
         "@type": "FAQPage",

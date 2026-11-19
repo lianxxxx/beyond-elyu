@@ -15,7 +15,7 @@ const DESCRIPTION =
 const FAQ = [
   {
     q: "What does Elyu mean?",
-    a: "Elyu is a nickname for La Union. It comes from saying the province's initials, L.U., out loud: \"el-yu\".",
+    a: 'Elyu is a nickname for La Union. It comes from saying the province\'s initials, L.U., out loud: "el-yu".',
   },
   {
     q: "Where is Elyu?",
@@ -49,6 +49,7 @@ export default function WhatIsElyuPage() {
         })}
       />
       <GuidePage
+        path="/what-is-elyu"
         eyebrow="The name"
         title={
           <>

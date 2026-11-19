@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   path: "/guides",
   title: "La Union Travel Guides",
   description:
-    "Every La Union guide in one place: tourist spots, beaches, Tangadan Falls, grape farms, and how to get there from Manila.",
+    "Every La Union guide in one place: tourist spots, a 3-day itinerary, Urbiztondo Beach, Immuki Island, San Fernando, Tangadan Falls, and grape farms.",
 });
 
 export default function GuidesPage() {

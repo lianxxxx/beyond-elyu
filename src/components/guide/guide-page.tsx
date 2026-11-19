@@ -7,8 +7,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { FiArrowLeft } from "react-icons/fi";
 import { FaqList } from "@/components/guide/faq-list";
+import { formatGuideDate, getGuide } from "@/lib/guides";
 
 export function GuidePage({
+  path,
   eyebrow,
   title,
   lede,
@@ -17,6 +19,7 @@ export function GuidePage({
   next,
   children,
 }: {
+  path: string;
   eyebrow: string;
   title: ReactNode;
   lede: string;
@@ -25,6 +28,7 @@ export function GuidePage({
   next: { href: string; label: string };
   children: ReactNode;
 }) {
+  const { updated } = getGuide(path);
   return (
     <main className="px-gutter py-bay">
       <article className="mx-auto max-w-3xl">
@@ -47,6 +51,9 @@ export function GuidePage({
         </h1>
         <p className="mt-8 max-w-[60ch] font-body text-lg leading-relaxed text-ink">
           {lede}
+        </p>
+        <p className="mt-4 font-body text-sm text-ink-soft">
+          Updated <time dateTime={updated}>{formatGuideDate(updated)}</time>
         </p>
 
         <figure className="mt-10">

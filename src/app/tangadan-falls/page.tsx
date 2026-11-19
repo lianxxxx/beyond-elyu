@@ -54,6 +54,7 @@ export default function TangadanFallsPage() {
         })}
       />
       <GuidePage
+        path="/tangadan-falls"
         eyebrow="San Gabriel"
         title={
           <>
@@ -74,9 +75,9 @@ export default function TangadanFallsPage() {
         <h2>You need a tour guide</h2>
         <p>
           A tour guide is strictly required for Tangadan Falls. There are
-          personnel watching the area, and you will be stopped if you
-          don&apos;t have one. You will want one anyway, because the walk to
-          the falls is long.
+          personnel watching the area, and you will be stopped if you don&apos;t
+          have one. You will want one anyway, because the walk to the falls is
+          long.
         </p>
 
         <h2>What to expect</h2>

@@ -46,6 +46,7 @@ export default function GrapeFarmsPage() {
         })}
       />
       <GuidePage
+        path="/grape-farms"
         eyebrow="Bauang"
         title={
           <>
@@ -88,9 +89,15 @@ export default function GrapeFarmsPage() {
 
         <h2>Before you go</h2>
         <ul>
-          <li>Confirm there is fruit to pick, since it depends on the harvest.</li>
-          <li>Ask about the price per kilo, as it varies by farm and season.</li>
-          <li>Check if you need an appointment and what the opening hours are.</li>
+          <li>
+            Confirm there is fruit to pick, since it depends on the harvest.
+          </li>
+          <li>
+            Ask about the price per kilo, as it varies by farm and season.
+          </li>
+          <li>
+            Check if you need an appointment and what the opening hours are.
+          </li>
         </ul>
 
         <h2>How to get there</h2>

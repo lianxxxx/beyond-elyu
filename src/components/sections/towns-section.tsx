@@ -7,13 +7,15 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Photo } from "@/components/shared/photo";
-import { FiArrowUpRight, FiMenu, FiX, FiChevronDown } from "react-icons/fi";
+import Link from "next/link";
 import {
-  TOWNS,
-  COAST_TOWNS,
-  INLAND_TOWNS,
-  type Town,
-} from "@/lib/la-union";
+  FiArrowRight,
+  FiArrowUpRight,
+  FiMenu,
+  FiX,
+  FiChevronDown,
+} from "react-icons/fi";
+import { TOWNS, COAST_TOWNS, INLAND_TOWNS, type Town } from "@/lib/la-union";
 import { Reveal } from "@/components/shared/reveal";
 import { Accent } from "@/components/shared/section-header";
 
@@ -140,6 +142,11 @@ const TOWN_MEDIA: Record<string, TownMedia> = {
     },
     links: [
       {
+        source: "beyond elyu guide",
+        title: "Immuki Island: how to get there",
+        href: "/immuki-island",
+      },
+      {
         source: "Trip.com",
         title: "Balaoan travel guide: top attractions & things to do",
         href: "https://www.trip.com/travel-guide/destination/balaoan-1475081/",
@@ -179,11 +186,17 @@ const TOWN_MEDIA: Record<string, TownMedia> = {
     badge: "Urbiztondo surf, San Juan",
     photo: {
       sourceName: "Psalm91st / Wikimedia Commons",
-      sourceUrl: "https://commons.wikimedia.org/wiki/File:Surf%E2%80%99s_up.jpg",
+      sourceUrl:
+        "https://commons.wikimedia.org/wiki/File:Surf%E2%80%99s_up.jpg",
       licenseName: "CC BY-SA 4.0",
       licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
     },
     links: [
+      {
+        source: "beyond elyu guide",
+        title: "Urbiztondo Beach: surf season and lessons",
+        href: "/urbiztondo-beach",
+      },
       {
         source: "The Poor Traveler",
         title: "25 La Union tourist spots & things to do",
@@ -207,6 +220,11 @@ const TOWN_MEDIA: Record<string, TownMedia> = {
     },
     links: [
       {
+        source: "beyond elyu guide",
+        title: "Tourist spots in San Fernando",
+        href: "/san-fernando-la-union",
+      },
+      {
         source: "Ma-Cho Temple",
         title: "The Ma-Cho Temple — San Fernando City, La Union",
         href: "https://machotemple.org/",
@@ -221,7 +239,13 @@ const TOWN_MEDIA: Record<string, TownMedia> = {
       sourceName: "Gapuz Grapes Farm",
       sourceUrl: "https://www.facebook.com/GapuzGrapesFarm/",
     },
-    links: [],
+    links: [
+      {
+        source: "beyond elyu guide",
+        title: "Grape farms in La Union",
+        href: "/grape-farms",
+      },
+    ],
   },
   Caba: {
     image: "town-caba-beach-camp.webp",
@@ -357,6 +381,11 @@ const TOWN_MEDIA: Record<string, TownMedia> = {
     },
     links: [
       {
+        source: "beyond elyu guide",
+        title: "Tangadan Falls: how to get there",
+        href: "/tangadan-falls",
+      },
+      {
         source: "The Poor Traveler",
         title: "La Union tourist spots & things to do — Tangadan Falls",
         href: "https://www.thepoortraveler.net/la-union-tourist-spots/",
@@ -452,7 +481,8 @@ const TOWN_MEDIA: Record<string, TownMedia> = {
     badge: "PUGAD, Pugo Adventure",
     photo: {
       sourceName: "RJD Explorer",
-      sourceUrl: "https://www.rjdexplorer.com/pugad-extreme-adventure-zone-up-north/",
+      sourceUrl:
+        "https://www.rjdexplorer.com/pugad-extreme-adventure-zone-up-north/",
     },
     links: [
       {
@@ -524,7 +554,7 @@ function Detail({
           </span>
         </div>
         <figcaption className="mt-2 font-body text-xs text-ink-soft">
-          Photo: {" "}
+          Photo:{" "}
           {media.photo.sourceUrl ? (
             <a
               href={media.photo.sourceUrl}
@@ -540,7 +570,7 @@ function Detail({
           {media.photo.licenseName && media.photo.licenseUrl && (
             <>
               {" "}
-              · {" "}
+              ·{" "}
               <a
                 href={media.photo.licenseUrl}
                 target="_blank"
@@ -559,29 +589,35 @@ function Detail({
           Read more
         </p>
         <ul className="mt-2 border-b border-ink/10">
-          {media.links.map((link) => (
-            <li key={link.href} className="border-t border-ink/10">
-              <a
-                href={link.href}
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-center justify-between gap-5 py-3.5"
-              >
-                <span className="min-w-0">
-                  <span className="block font-body text-xs font-medium uppercase tracking-[0.14em] text-ink-soft">
-                    {link.source}
+          {media.links.map((link) => {
+            // Our own guides ("/...") navigate in place with next/link;
+            // outside sources open in a new tab.
+            const internal = link.href.startsWith("/");
+            const LinkTag = internal ? Link : "a";
+            const Arrow = internal ? FiArrowRight : FiArrowUpRight;
+            return (
+              <li key={link.href} className="border-t border-ink/10">
+                <LinkTag
+                  href={link.href}
+                  {...(internal ? {} : { target: "_blank", rel: "noreferrer" })}
+                  className="group flex items-center justify-between gap-5 py-3.5"
+                >
+                  <span className="min-w-0">
+                    <span className="block font-body text-xs font-medium uppercase tracking-[0.14em] text-ink-soft">
+                      {link.source}
+                    </span>
+                    <span className="mt-1 block font-display text-base font-semibold leading-snug tracking-tight text-ink">
+                      {link.title}
+                    </span>
                   </span>
-                  <span className="mt-1 block font-display text-base font-semibold leading-snug tracking-tight text-ink">
-                    {link.title}
-                  </span>
-                </span>
-                <FiArrowUpRight
-                  aria-hidden
-                  className="size-4 shrink-0 text-ink-soft transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink"
-                />
-              </a>
-            </li>
-          ))}
+                  <Arrow
+                    aria-hidden
+                    className="size-4 shrink-0 text-ink-soft transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ink"
+                  />
+                </LinkTag>
+              </li>
+            );
+          })}
         </ul>
       </nav>
     </div>
@@ -904,7 +940,8 @@ export function TownsSection() {
               })}
             </div>
             <span className="font-display text-xs font-semibold tabular-nums text-ink-soft">
-              {String(activeIndex + 1).padStart(2, "0")} / {ORDERED_TOWNS.length}
+              {String(activeIndex + 1).padStart(2, "0")} /{" "}
+              {ORDERED_TOWNS.length}
             </span>
           </div>
         </div>

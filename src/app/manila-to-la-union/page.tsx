@@ -50,6 +50,7 @@ export default function ManilaToLaUnionPage() {
         })}
       />
       <GuidePage
+        path="/manila-to-la-union"
         eyebrow="Getting there"
         title={
           <>
@@ -77,11 +78,7 @@ export default function ManilaToLaUnionPage() {
         </p>
         <ul>
           <li>
-            <a
-              href="https://launionbus.ph/"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a href="https://launionbus.ph/" target="_blank" rel="noreferrer">
               Check live schedules and fares
             </a>
           </li>
@@ -108,9 +105,10 @@ export default function ManilaToLaUnionPage() {
         <h2>By car</h2>
         <p>
           Driving gives you the most freedom once you arrive, especially for
-          inland stops like La Union&apos;s waterfalls. Take NLEX, SCTEX, and TPLEX north, leave the expressway at
-          Rosario, then follow the coast road up through the province. Travel
-          time follows traffic, so leave early on weekends.
+          inland stops like La Union&apos;s waterfalls. Take NLEX, SCTEX, and
+          TPLEX north, leave the expressway at Rosario, then follow the coast
+          road up through the province. Travel time follows traffic, so leave
+          early on weekends.
         </p>
         <p>
           <a

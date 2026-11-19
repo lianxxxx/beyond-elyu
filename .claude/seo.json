@@ -1,0 +1,10 @@
+{
+  "siteUrl": "https://elyu.vercel.app",
+  "live": true,
+  "topic": "An editorial travel guide to La Union (Elyu), Philippines, for local travelers planning a trip beyond the surf.",
+  "market": { "location_code": 2608, "language_code": "en", "label": "Philippines, English" },
+  "extraMarkets": [],
+  "competitors": [],
+  "reportDir": "docs/seo",
+  "gitignoreReports": false
+}

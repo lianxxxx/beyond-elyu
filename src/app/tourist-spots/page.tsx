@@ -45,6 +45,7 @@ export default function TouristSpotsPage() {
         })}
       />
       <GuidePage
+        path="/tourist-spots"
         eyebrow="Where to go"
         title={
           <>
@@ -60,7 +61,10 @@ export default function TouristSpotsPage() {
             "https://www.facebook.com/61573138859977/posts/the-world-is-too-beautiful-to-stay-in-one-place-immuki-island-paraoir-balaoan-la/122114503202771295/",
         }}
         faq={FAQ}
-        next={{ href: "/beaches", label: "Next: beaches in La Union" }}
+        next={{
+          href: "/la-union-itinerary",
+          label: "Next: a 3-day La Union itinerary",
+        }}
       >
         <h2>North coast: Bangar, Luna, and Balaoan</h2>
         <ul>
@@ -80,7 +84,10 @@ export default function TouristSpotsPage() {
             <strong>Bahay na Bato, Luna:</strong> a stone art house and garden.
           </li>
           <li>
-            <strong>Immuki Island, Balaoan:</strong> turquoise tidal rock pools.
+            <strong>
+              <Link href="/immuki-island">Immuki Island, Balaoan</Link>:
+            </strong>{" "}
+            turquoise tidal rock pools.
           </li>
           <li>
             <strong>Man-made Forest, Balaoan:</strong> a road under a green
@@ -89,10 +96,16 @@ export default function TouristSpotsPage() {
         </ul>
 
         <h2>Central coast: San Juan, San Fernando, and Bacnotan</h2>
+        <p>
+          The capital has enough for half a day on its own. See{" "}
+          <Link href="/san-fernando-la-union">San Fernando, La Union</Link>.
+        </p>
         <ul>
           <li>
-            <strong>Urbiztondo Beach, San Juan:</strong> the surf that made the
-            town famous.
+            <strong>
+              <Link href="/urbiztondo-beach">Urbiztondo Beach, San Juan</Link>:
+            </strong>{" "}
+            the surf that made the town famous.
           </li>
           <li>
             <strong>Ma-Cho Temple, San Fernando:</strong> a colorful temple at
@@ -165,7 +178,9 @@ export default function TouristSpotsPage() {
 
         <p>
           Coming from the city? Start with{" "}
-          <Link href="/manila-to-la-union">how to get from Manila</Link>.
+          <Link href="/manila-to-la-union">how to get from Manila</Link>. To fit
+          the best of these into a few days, follow our{" "}
+          <Link href="/la-union-itinerary">3-day La Union itinerary</Link>.
         </p>
       </GuidePage>
     </>

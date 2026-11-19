@@ -21,7 +21,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...GUIDES.map((guide) => ({
       url: `${SITE.url}${guide.href}`,
-      lastModified,
+      // The real edit date, so search engines can trust lastModified.
+      lastModified: new Date(guide.updated),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

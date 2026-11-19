@@ -1,5 +1,5 @@
 // /beaches: targets "beaches in la union", "la union beach",
-// "san juan la union beach", "urbiztondo beach".
+// "san juan la union beach". Urbiztondo and Immuki have their own pages.
 
 import Link from "next/link";
 import { GuidePage } from "@/components/guide/guide-page";
@@ -45,6 +45,7 @@ export default function BeachesPage() {
         })}
       />
       <GuidePage
+        path="/beaches"
         eyebrow="The coast"
         title={
           <>
@@ -59,14 +60,16 @@ export default function BeachesPage() {
           creditHref: "https://www.instagram.com/p/C6diq8jPbAh/?img_index=2",
         }}
         faq={FAQ}
-        next={{ href: "/tangadan-falls", label: "Next: Tangadan Falls" }}
+        next={{ href: "/urbiztondo-beach", label: "Next: Urbiztondo Beach" }}
       >
         <h2>Urbiztondo Beach, San Juan</h2>
         <p>
           This is the famous one. Urbiztondo is the break that made San Juan the
           surfing capital of the northern Philippines, and it is where most
           first-time visitors stay. Expect the biggest crowds in the province
-          here.
+          here. Read our{" "}
+          <Link href="/urbiztondo-beach">Urbiztondo Beach guide</Link> for the
+          surf season and lessons.
         </p>
 
         <h2>Pebble Beach, Luna</h2>
@@ -79,7 +82,8 @@ export default function BeachesPage() {
         <h2>Immuki Island, Balaoan</h2>
         <p>
           Not a beach in the usual sense: Immuki is known for its turquoise
-          tidal rock pools and bamboo rafts.
+          tidal rock pools and bamboo rafts. See{" "}
+          <Link href="/immuki-island">how to get to Immuki Island</Link>.
         </p>
 
         <h2>Bauang</h2>
