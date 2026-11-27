@@ -6,8 +6,10 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowLeft } from "react-icons/fi";
+import { CopyLink } from "@/components/guide/copy-link";
 import { FaqList } from "@/components/guide/faq-list";
 import { formatGuideDate, getGuide } from "@/lib/guides";
+import { SITE } from "@/lib/site";
 
 export function GuidePage({
   path,
@@ -52,9 +54,12 @@ export function GuidePage({
         <p className="mt-8 max-w-[60ch] font-body text-lg leading-relaxed text-ink">
           {lede}
         </p>
-        <p className="mt-4 font-body text-sm text-ink-soft">
-          Updated <time dateTime={updated}>{formatGuideDate(updated)}</time>
-        </p>
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <p className="font-body text-sm text-ink-soft">
+            Updated <time dateTime={updated}>{formatGuideDate(updated)}</time>
+          </p>
+          <CopyLink url={`${SITE.url}${path}`} />
+        </div>
 
         <figure className="mt-10">
           <div className="relative aspect-[16/10] overflow-hidden rounded-[2rem] shadow-soft">
@@ -84,12 +89,15 @@ export function GuidePage({
           {children}
         </div>
 
-        <section className="mt-16 max-w-[60ch]">
-          <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">
-            Quick answers
-          </h2>
-          <FaqList faq={faq} className="mt-6 space-y-6" />
-        </section>
+        {/* Only for questions the body doesn't already answer. */}
+        {faq.length > 0 && (
+          <section className="mt-16 max-w-[60ch]">
+            <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">
+              Quick answers
+            </h2>
+            <FaqList faq={faq} className="mt-6 space-y-6" />
+          </section>
+        )}
 
         <Link
           href={next.href}

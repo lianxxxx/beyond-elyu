@@ -6,7 +6,7 @@ import { ImageResponse } from "next/og";
 // risk (the Clash Display .woff2 is variable and unreliable through satori).
 // satori supports only flexbox + a CSS subset; every container sets display.
 export const alt =
-  "beyond elyu — Elyu is beyond the surf. An editorial field guide to the coast everyone thinks they already know.";
+  "beyond elyu: Elyu is beyond the surf. An editorial field guide to the coast everyone thinks they already know.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
