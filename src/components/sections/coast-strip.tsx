@@ -280,7 +280,7 @@ export function CoastStrip() {
           <div
             ref={scrollerRef}
             onScroll={handleScroll}
-            aria-label="Top spots — swipe to browse"
+            aria-label="Top spots, swipe to browse"
             className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {FRAMES.map((frame) => (

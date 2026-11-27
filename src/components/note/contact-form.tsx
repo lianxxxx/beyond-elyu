@@ -200,7 +200,7 @@ export function ContactForm() {
         </button>
         {status === "error" && (
           <span className="font-body text-sm text-terracotta">
-            Something went wrong — please try again.
+            Something went wrong. Please try again.
           </span>
         )}
       </div>

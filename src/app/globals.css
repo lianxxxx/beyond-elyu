@@ -106,7 +106,7 @@
   --terracotta: oklch(0.6006 0.1311 41.47);   /* #C0623D */
   --terracotta-soft: oklch(0.667 0.118 43);   /* hover */
   --ink: oklch(0.2715 0.0094 67.42);          /* #2A2622 */
-  --ink-soft: oklch(0.2715 0.0094 67.42 / 0.62);
+  --ink-soft: oklch(0.2715 0.0094 67.42 / 0.7); /* 0.62 failed 4.5:1 on white */
 
   /* Semantic tokens, themed onto the brand (shadcn-compatible) */
   --background: var(--paper);

@@ -913,7 +913,7 @@ export function TownsSection() {
           <div
             ref={mobileScrollerRef}
             onScroll={handleCarouselScroll}
-            aria-label="Towns — swipe to browse"
+            aria-label="Towns, swipe to browse"
             className="-mx-2 mt-6 flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {ORDERED_TOWNS.map((t) => (

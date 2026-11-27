@@ -49,7 +49,7 @@ export function SiteNav() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-gutter py-3">
           <a
             href="#top"
-            aria-label="elyu — home"
+            aria-label="elyu, home"
             className="relative z-[60] font-display text-xl font-semibold lowercase tracking-tight text-ink"
           >
             elyu

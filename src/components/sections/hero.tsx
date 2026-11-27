@@ -22,7 +22,7 @@ export function Hero() {
         <header className="flex items-center justify-between">
           <a
             href="#top"
-            aria-label="elyu — home"
+            aria-label="elyu, home"
             className="relative z-[60] font-display text-2xl font-semibold lowercase tracking-tight text-ink"
           >
             elyu
