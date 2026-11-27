@@ -66,6 +66,10 @@ export default function AboutPage() {
             alt="The 'im just a girl' sad hamster meme"
             width={360}
             height={360}
+            // Visible on first load on tablet and desktop, so don't lazy load.
+            // Shown at 144px (w-36), so ask for a small file.
+            loading="eager"
+            sizes="144px"
             className="h-auto w-36 rounded-2xl"
           />
         </figure>
