@@ -18,10 +18,6 @@ const FAQ = [
     a: "Urbiztondo Beach in San Juan is the best known, thanks to its surf. Tangadan Falls in San Gabriel and Immuki Island in Balaoan are also among the province's most popular stops.",
   },
   {
-    q: "What can you do in La Union besides surfing?",
-    a: "You can swim at Tangadan Falls, visit the Ma-Cho Temple in San Fernando, see the Baluarte watchtower in Luna, pick grapes in Bauang, or buy inabel cloth in Bangar.",
-  },
-  {
     q: "Are the tourist spots in La Union close together?",
     a: "The coastal stops line up north to south, while the waterfalls sit inland in towns like San Gabriel and Bagulin. Group your stops by area instead of crossing the province in one day.",
   },
@@ -66,6 +62,29 @@ export default function TouristSpotsPage() {
           label: "Next: a 3-day La Union itinerary",
         }}
       >
+        <h2>If you only have time for a few</h2>
+        <p>These are the ones we would go back to.</p>
+        <ul>
+          <li>
+            <strong>
+              <Link href="/tangadan-falls">Tangadan Falls, San Gabriel</Link>:
+            </strong>{" "}
+            a lot of stairs to get there, and the water is cold even at noon.
+          </li>
+          <li>
+            <strong>Dupagan Falls, San Gabriel:</strong> in the same town as
+            Tangadan, so you can do both.
+          </li>
+          <li>
+            <strong>Taboc pottery, San Juan:</strong> the barangay where clay
+            pots are still made.
+          </li>
+          <li>
+            <strong>Bahay na Bato, Luna:</strong> it sits by the pebble beach,
+            so you get two stops in one.
+          </li>
+        </ul>
+
         <h2>North coast: Bangar, Luna, and Balaoan</h2>
         <ul>
           <li>
@@ -178,9 +197,7 @@ export default function TouristSpotsPage() {
 
         <p>
           Coming from the city? Start with{" "}
-          <Link href="/manila-to-la-union">how to get from Manila</Link>. To fit
-          the best of these into a few days, follow our{" "}
-          <Link href="/la-union-itinerary">3-day La Union itinerary</Link>.
+          <Link href="/manila-to-la-union">how to get from Manila</Link>.
         </p>
       </GuidePage>
     </>

@@ -22,10 +22,6 @@ const FAQ = [
     a: "Elyu is La Union, a province on Luzon's northwest coast in the Ilocos Region of the Philippines. It runs from the West Philippine Sea up into the Cordillera foothills.",
   },
   {
-    q: "Is Elyu the same as San Juan?",
-    a: "Not quite. People often use Elyu to mean the surf town of San Juan, but San Juan is one town in La Union. The province has one city and nineteen towns.",
-  },
-  {
     q: "How far is Elyu from Manila?",
     a: "Direct buses from Metro Manila take roughly 5 to 7 hours to reach the City of San Fernando and San Juan. Schedules change, so confirm with the operator before you leave.",
   },
@@ -70,33 +66,48 @@ export default function WhatIsElyuPage() {
           label: "Next: how to get from Manila to La Union",
         }}
       >
-        <h2>Where is Elyu?</h2>
+        <h2>How do you say Elyu?</h2>
         <p>
-          Elyu is on Luzon&apos;s northwest coast, in the Ilocos Region of the
-          Philippines. La Union is a thin province that runs from the West
-          Philippine Sea up into the Cordillera foothills. Its capital is the
-          City of San Fernando.
+          EL-yoo. It&apos;s just the letters L and U said fast. You&apos;ll see
+          it spelled Elyu, ElYu, or El Yu, and they all mean the same place.
+          On a bus sign or a map it&apos;s always La Union. Elyu is what people
+          say out loud, write in captions, and tag on photos.
+        </p>
+
+        <h2>Is Elyu a city or a province?</h2>
+        <p>
+          A province. La Union has one city, the City of San Fernando, which is
+          also the capital, and nineteen towns. So when someone says
+          they&apos;re &quot;going to Elyu,&quot; they could mean any of them,
+          though most of the time they mean the beach towns along the coast.
+        </p>
+
+        <h2>Is Elyu in Pangasinan?</h2>
+        <p>
+          No. La Union is its own province in Region I, the Ilocos Region.
+          Pangasinan is its neighbor to the south, Ilocos Sur is to the north,
+          and Benguet is to the east, up in the mountains. The mix-up is easy
+          to make: if you come up from Manila by bus, you pass through
+          Pangasinan before you cross into La Union at Rosario.
         </p>
 
         <h2>Why people think Elyu is just San Juan</h2>
         <p>
           San Juan is the surfing capital of the northern Philippines, and its
-          break at Urbiztondo Beach is what most visitors come for. So the
-          nickname got attached to one surf town. But La Union is one city and
-          nineteen towns, and San Juan is only one of them.
+          break at <Link href="/urbiztondo-beach">Urbiztondo Beach</Link> is
+          what most visitors come for. So the nickname got attached to one
+          surf town. But San Juan is only one of the twenty, and the rest of
+          the province has waterfalls, grape farms, weaving towns, and a
+          capital city with its own <Link href="/san-fernando-la-union">things
+          to see</Link>.
         </p>
 
-        <h2>What Elyu is known for, beyond the surf</h2>
-        <ul>
-          <li>Inabel weaving in Bangar</li>
-          <li>The Basilica of Our Lady of Charity in Agoo</li>
-          <li>Basi, a sugarcane wine, in Naguilian</li>
-          <li>Honey in Bacnotan</li>
-          <li>Grape farms in Bauang</li>
-          <li>Tangadan Falls in San Gabriel</li>
-        </ul>
+        <h2>What language do people speak in Elyu?</h2>
         <p>
-          See them all in <Link href="/#towns">the town by town guide</Link>.
+          Ilocano is the main language at home and in the market. Tagalog and
+          English are widely understood, especially in San Juan and San
+          Fernando, so getting around is easy even if you don&apos;t speak
+          Ilocano.
         </p>
       </GuidePage>
     </>

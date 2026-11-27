@@ -10,7 +10,7 @@ export const GUIDES = [
     label: "La Union tourist spots",
     summary: "The best places to see, town by town.",
     published: "2026-11-02",
-    updated: "2026-11-19",
+    updated: "2026-11-27",
   },
   {
     href: "/la-union-itinerary",
@@ -52,7 +52,7 @@ export const GUIDES = [
     label: "Tangadan Falls",
     summary: "Where it is and how to get there.",
     published: "2026-11-02",
-    updated: "2026-11-19",
+    updated: "2026-11-27",
   },
   {
     href: "/grape-farms",
@@ -73,7 +73,7 @@ export const GUIDES = [
     label: "What does Elyu mean?",
     summary: "Where the nickname comes from.",
     published: "2026-11-02",
-    updated: "2026-11-19",
+    updated: "2026-11-27",
   },
 ] as const;
 

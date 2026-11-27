@@ -1,6 +1,6 @@
 // /tangadan-falls: targets "tangadan falls" and "tangadan falls la union".
-// No fees or guide rates on purpose: they change, so the page points to the
-// province and tour listings instead.
+// Guide fee and life vest prices come from Leyanne's own trip, labeled
+// "when we went" since rates change.
 
 import Link from "next/link";
 import { GuidePage } from "@/components/guide/guide-page";
@@ -11,30 +11,10 @@ import { guideJsonLd } from "@/lib/structured-data";
 
 const TITLE = "Tangadan Falls, La Union: How to Get There";
 const DESCRIPTION =
-  "Tangadan Falls is a two-tier waterfall in San Gabriel, La Union. Here is how to get there, why you need a tour guide, and what to expect on the trek.";
+  "Tangadan Falls is a two-tier waterfall in San Gabriel, La Union. How to get there, how much the tour guide costs, and what the trek is really like.";
 
-const FAQ = [
-  {
-    q: "Where is Tangadan Falls?",
-    a: "Tangadan Falls is in Barangay Amontoc, San Gabriel, an inland town in La Union.",
-  },
-  {
-    q: "How tall is Tangadan Falls?",
-    a: "Tangadan Falls has two tiers, and its main cascade is often described as about 50 feet high.",
-  },
-  {
-    q: "How do you get to Tangadan Falls from Manila?",
-    a: "Take a bus from Metro Manila to San Fernando, La Union, then continue to San Gabriel by tricycle or jeepney. Short on time? Book a tour that handles the transfer.",
-  },
-  {
-    q: "Do you need a tour guide for Tangadan Falls?",
-    a: "Yes. A tour guide is strictly required. There are personnel watching the area, and you will be stopped if you do not have one. The walk to the falls is also long, so you need the guide anyway.",
-  },
-  {
-    q: "Is there another waterfall near Tangadan Falls?",
-    a: "Yes. San Gabriel also has Dupagan Falls, a narrow cascade in a turquoise gorge.",
-  },
-] as const;
+// No FAQ: every question it used to answer is now a section in the body.
+const FAQ: readonly { q: string; a: string }[] = [];
 
 export const metadata = pageMetadata({
   path: "/tangadan-falls",
@@ -76,16 +56,50 @@ export default function TangadanFallsPage() {
         <p>
           A tour guide is strictly required for Tangadan Falls. There are
           personnel watching the area, and you will be stopped if you don&apos;t
-          have one. You will want one anyway, because the walk to the falls is
-          long.
+          have one. When we went, the guide cost about ₱800 for a group of up
+          to six, plus a registration fee. There were exactly six of us. Rates
+          can change, so ask when you register.
+        </p>
+        <p>
+          The guide is worth it. Ours stayed with us the whole way, watched us
+          at the falls like a lifeguard, and helped us climb back up the rocks
+          after we jumped. If the guides see you struggling on the trail, they
+          offer to carry your things for free. Ours spoke Ilocano like us, so
+          talking was easy. He brought his own packed lunch, and we shared our
+          food with him.
         </p>
 
-        <h2>What to expect</h2>
+        <h2>The trek</h2>
+        <p>
+          The trail is paved, which sounds easy until you see the stairs.
+          There are a lot of them. There are spots to rest along the way, and
+          you will use them. My legs were shaking by the end. I work from home,
+          so I was not ready for it.
+        </p>
+        <p>
+          It&apos;s doable, though. There were kids there too. Bring patience,
+          and if you can, walk a bit in the days before your trip so it
+          doesn&apos;t hit you all at once.
+        </p>
+
+        <h2>At the falls</h2>
         <p>
           The falls drop about 50 feet into a wide green basin on the Baroro
-          River. Getting there is part of the trip: you trek past rice fields
-          and bamboo, and cross flowing rivers on the way in. Wear shoes that
-          can get wet.
+          River. The water is deep, so you can rent a life vest for ₱50. I
+          can&apos;t swim, and the vest is the reason I still got in.
+        </p>
+        <p>
+          We got there around noon, under the full sun, and the water was
+          still cold. Really cold. After all those stairs, that was a nice
+          surprise.
+        </p>
+
+        <h2>Jeep or motorbike</h2>
+        <p>
+          Most visitors hire a jeep and ride on the roof (top load) for the
+          view on the way up. We rode motorbikes instead. The roads up to San
+          Gabriel are steep, and we had to stop a lot so the bikes wouldn&apos;t
+          overheat. That&apos;s partly why we only got there at lunchtime.
         </p>
 
         <h2>How to get there</h2>
@@ -104,8 +118,7 @@ export default function TangadanFallsPage() {
             <a
               href="https://www.klook.com/en-PH/activity/159771-tangadan-falls-tour/"
               target="_blank"
-              rel="noreferrer"
-            >
+              rel="noreferrer"            >
               Book a Tangadan Falls tour
             </a>
             .
