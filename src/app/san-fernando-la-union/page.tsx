@@ -12,7 +12,7 @@ import { guideJsonLd } from "@/lib/structured-data";
 const PATH = "/san-fernando-la-union";
 const TITLE = "San Fernando, La Union: Tourist Spots and Things to Do";
 const DESCRIPTION =
-  "What to see in the City of San Fernando, the capital of La Union: Ma-Cho Temple, Poro Point, the Pindangan Ruins, the cathedral, and the botanical garden.";
+  "Tourist spots and things to do in San Fernando, La Union's capital: Ma-Cho Temple, Poro Point, the Pindangan Ruins, the cathedral, and the botanical garden.";
 
 const FAQ = [
   {
@@ -69,7 +69,7 @@ export default function SanFernandoPage() {
         faq={FAQ}
         next={{ href: "/tangadan-falls", label: "Next: Tangadan Falls" }}
       >
-        <h2>Tourist spots in San Fernando</h2>
+        <h2>Tourist spots in San Fernando, La Union</h2>
         <ul>
           <li>
             <strong>Ma-Cho Temple:</strong> a colorful Taoist temple on a hill

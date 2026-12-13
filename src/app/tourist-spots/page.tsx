@@ -8,7 +8,7 @@ import { Accent } from "@/components/shared/section-header";
 import { pageMetadata } from "@/lib/metadata";
 import { guideJsonLd } from "@/lib/structured-data";
 
-const TITLE = "La Union Tourist Spots: Where to Go, Town by Town";
+const TITLE = "La Union Tourist Spots 2026: Where to Go, Town by Town";
 const DESCRIPTION =
   "The best tourist spots in La Union, from Urbiztondo Beach and Tangadan Falls to Immuki Island, Ma-Cho Temple, and the Baluarte watchtower in Luna.";
 

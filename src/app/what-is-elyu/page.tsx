@@ -8,9 +8,9 @@ import { Accent } from "@/components/shared/section-header";
 import { pageMetadata } from "@/lib/metadata";
 import { guideJsonLd } from "@/lib/structured-data";
 
-const TITLE = "What Does Elyu Mean? And Where Is Elyu?";
+const TITLE = "Elyu Meaning: Why La Union Is Called Elyu";
 const DESCRIPTION =
-  "Elyu is the nickname for La Union, a coastal province in northern Luzon. Here is where the name comes from, where Elyu is, and how far it is from Manila.";
+  "Elyu means La Union: say the initials L.U. out loud and you get el-yu. Here is where the nickname comes from, where Elyu is, and how far it is from Manila.";
 
 const FAQ = [
   {

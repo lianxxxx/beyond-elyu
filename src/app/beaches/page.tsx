@@ -8,11 +8,15 @@ import { Accent } from "@/components/shared/section-header";
 import { pageMetadata } from "@/lib/metadata";
 import { guideJsonLd } from "@/lib/structured-data";
 
-const TITLE = "Beaches in La Union: Surf, Pebbles, and Quiet Shores";
+const TITLE = "Elyu Beaches: Where to Swim and Surf in La Union";
 const DESCRIPTION =
-  "A guide to the beaches of La Union: Urbiztondo in San Juan, Pebble Beach in Luna, the Bauang shore, Immuki Island's rock pools, and quiet southern camps.";
+  "The best beaches in Elyu (La Union): Urbiztondo for surf in San Juan, Pebble Beach in Luna, Immuki Island's rock pools, Bauang, and quiet shores down south.";
 
 const FAQ = [
+  {
+    q: "What is the best beach in Elyu?",
+    a: "There isn't one best beach. It depends on what you want. For surf and a crowd, go to Urbiztondo in San Juan. For fewer people, try Bacnotan, which is calm and still has surf lessons, or Luna and Dargayos Cove. For an old-school beach day, go to Bauang, once called the Beach Capital of the Philippines before Boracay took over.",
+  },
   {
     q: "What is the best beach in La Union for surfing?",
     a: "Urbiztondo Beach in San Juan is the main surf beach and the reason the town is called the surfing capital of the northern Philippines.",
