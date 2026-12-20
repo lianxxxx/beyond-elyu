@@ -38,7 +38,7 @@ export const GUIDES = [
     label: "Immuki Island",
     summary: "Balaoan's tidal rock pools, and how to get there.",
     published: "2026-11-19",
-    updated: "2026-11-19",
+    updated: "2026-12-20",
   },
   {
     href: "/san-fernando-la-union",
