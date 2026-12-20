@@ -50,7 +50,7 @@ export function GuideLinks() {
               id="guides-heading"
               className="mt-5 font-display text-headline font-semibold tracking-tight text-ink"
             >
-              <span className="whitespace-nowrap text-[clamp(2rem,7vw,4.75rem)]">
+              <span className="whitespace-nowrap text-[clamp(2rem,7vw,4.75rem)] max-[379px]:text-[1.75rem]">
                 Know before you <Accent>go</Accent>.
               </span>
             </h2>

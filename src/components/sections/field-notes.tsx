@@ -46,7 +46,7 @@ export function FieldNotes() {
         <SectionHeader
           eyebrow="What people say"
           title={
-            <span className="whitespace-nowrap text-[clamp(2rem,7vw,4.75rem)]">
+            <span className="whitespace-nowrap text-[clamp(2rem,7vw,4.75rem)] max-[379px]:text-[1.75rem]">
               They <Accent>come back</Accent>.
             </span>
           }
