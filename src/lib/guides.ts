@@ -66,7 +66,7 @@ export const GUIDES = [
     label: "Manila to La Union",
     summary: "Buses, terminals, and driving.",
     published: "2026-11-02",
-    updated: "2026-11-19",
+    updated: "2026-12-20",
   },
   {
     href: "/what-is-elyu",

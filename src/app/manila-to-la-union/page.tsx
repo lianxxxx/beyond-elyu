@@ -23,6 +23,10 @@ const FAQ = [
     a: "Partas and Viron both run direct buses from Metro Manila to the City of San Fernando and San Juan.",
   },
   {
+    q: "How much is the bus fare from Manila to La Union?",
+    a: "When my friend went, a regular bus was a little over ₱900. Fares change with the bus company and seat type, so check a booking site for the current price.",
+  },
+  {
     q: "Where do you board the bus to La Union?",
     a: "Selected Partas trips can be booked from Pasay, PITX, or Cubao. Check your ticket for the exact terminal before you leave.",
   },
@@ -74,7 +78,9 @@ export default function ManilaToLaUnionPage() {
         <p>
           Partas and Viron run north from Metro Manila to San Fernando and San
           Juan. Selected Partas trips can be reserved from Pasay, PITX, or
-          Cubao.
+          Cubao. When my friend went, a regular bus was a little over ₱900.
+          Fares change with the bus and the seat type, so check the links
+          below for the current price.
         </p>
         <ul>
           <li>
