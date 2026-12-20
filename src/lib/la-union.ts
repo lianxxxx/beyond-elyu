@@ -237,10 +237,3 @@ export const COAST_TOWNS = TOWNS.filter((t) => t.kind === "coast").sort((a, b) =
 export const INLAND_TOWNS = TOWNS.filter((t) => t.kind === "inland").sort(
   (a, b) => a.name.localeCompare(b.name),
 );
-
-// Stylized geography shared by the map and the roll-call locator.
-export const COASTLINE =
-  "M 205 55 C 175 150, 225 215, 200 300 C 178 380, 235 450, 232 520 C 230 590, 285 650, 300 720 L 312 770";
-export const SEA = `${COASTLINE} L 0 770 L 0 55 Z`;
-export const FOOTHILLS =
-  "M 520 60 C 545 180, 515 300, 535 420 C 550 540, 520 660, 540 760";

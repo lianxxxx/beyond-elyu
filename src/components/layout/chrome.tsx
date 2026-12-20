@@ -65,20 +65,3 @@ export function IconButton({
     </a>
   );
 }
-
-/* Small uppercase metadata label — dates, roles, counts. */
-export function Meta({
-  children,
-  className = "",
-}: {
-  children: ReactNode;
-  className?: string;
-}) {
-  return (
-    <span
-      className={`font-body text-[0.72rem] font-medium uppercase tracking-[0.18em] text-ink-soft ${className}`}
-    >
-      {children}
-    </span>
-  );
-}

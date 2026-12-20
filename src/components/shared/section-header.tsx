@@ -26,16 +26,6 @@ export function Accent({ children }: { children: ReactNode }) {
   );
 }
 
-// The inspo's literal highlighter — a sage swipe in our brand green, ink text on
-// top. Use for quieter emphasis in ledes/body, where terracotta would be too loud.
-export function Mark({ children }: { children: ReactNode }) {
-  return (
-    <span className="box-decoration-clone rounded-[0.18em] bg-sea-mist/60 px-[0.16em] py-[0.02em] text-ink">
-      {children}
-    </span>
-  );
-}
-
 export function SectionHeader({
   eyebrow,
   title,
