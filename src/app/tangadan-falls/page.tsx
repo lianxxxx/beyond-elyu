@@ -9,7 +9,7 @@ import { Accent } from "@/components/shared/section-header";
 import { pageMetadata } from "@/lib/metadata";
 import { guideJsonLd } from "@/lib/structured-data";
 
-const TITLE = "Tangadan Falls, La Union: How to Get There";
+const TITLE = "Tangadan Falls, La Union: Guide Fee, the Trek, and How to Get There";
 const DESCRIPTION =
   "Tangadan Falls is a two-tier waterfall in San Gabriel, La Union. How to get there, how much the tour guide costs, and what the trek is really like.";
 
@@ -72,8 +72,9 @@ export default function TangadanFallsPage() {
         <h2>The trek</h2>
         <p>
           The trail is paved, which sounds easy until you see the stairs.
-          There are a lot of them. There are spots to rest along the way, and
-          you will use them. My legs were shaking by the end. I work from home,
+          There are a lot of them. The walk takes about 30 to 45 minutes,
+          depending on how often you stop. There are spots to rest along the
+          way, and you will use them. My legs were shaking by the end. I work from home,
           so I was not ready for it.
         </p>
         <p>
@@ -82,7 +83,7 @@ export default function TangadanFallsPage() {
           doesn&apos;t hit you all at once.
         </p>
 
-        <h2>At the falls</h2>
+        <h2>Can you swim at Tangadan Falls?</h2>
         <p>
           The falls drop about 50 feet into a wide green basin on the Baroro
           River. The water is deep, so you can rent a life vest for ₱50. I

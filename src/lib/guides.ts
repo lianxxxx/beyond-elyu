@@ -52,7 +52,7 @@ export const GUIDES = [
     label: "Tangadan Falls",
     summary: "Where it is and how to get there.",
     published: "2026-11-02",
-    updated: "2026-11-27",
+    updated: "2026-12-20",
   },
   {
     href: "/grape-farms",
